@@ -89,7 +89,7 @@ A calculator web application developed to practice programming and web developme
 
 **Technologies:** HTML, CSS, JavaScript
 
-[Explore My GitHub]([https://github.com/pralaymahala1](https://pralaymahala1.github.io/calcpro/))
+[Live Demo](https://pralaymahala1.github.io/calcpro/)
 
 ### 🌐 Personal Portfolio
 
