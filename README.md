@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:0052D4,100:00E5FF&height=220&section=header&text=PRALAY%20MAHALA&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Cybersecurity%20Engineer&descAlignY=60&descSize=20" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:003B73,100:00E5FF&height=260&section=header&text=PRALAY%20MAHALA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20CYBERSECURITY%20ENGINEER&descAlignY=60&descSize=19&animation=fadeIn" width="100%" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=B.Tech+Computer+Science+Student;Learning+Python+%26+Linux;Exploring+Cybersecurity;Interested+in+Blue+Team+Security;Building+Projects+%26+Learning+Every+Day" />
 
